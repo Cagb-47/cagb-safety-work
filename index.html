@@ -6,6 +6,18 @@
   <title>CAGB Safety Work | Acervo Técnico Editável de SST para Técnicos em Segurança do Trabalho</title>
   <meta name="description" content="Acervo técnico 100% editável para TSTs: PGR, GRO, Ordens de Serviço, treinamentos por NR, checklists de inspeção, planilhas de EPI e ASO e biblioteca de DDS. Experiência em SST desde 2007." />
   <meta name="theme-color" content="#0A1D30" />
+
+  <!-- Prévia do link no Facebook, WhatsApp e LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="CAGB Safety Work" />
+  <meta property="og:url" content="https://cagb-47.github.io/cagb-safety-work/" />
+  <meta property="og:title" content="CAGB Safety Work | Apps de Bolso e 10 DDS grátis para o TST" />
+  <meta property="og:description" content="Relatório de inspeção pela foto, NRs em mapas mentais e documentos de SST que se preenchem sozinhos. R$ 9,99 cada, pagamento único. Peça os 10 DDS grátis no WhatsApp." />
+  <meta property="og:image" content="https://cagb-47.github.io/cagb-safety-work/assets/og-cagb.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6 11.9 28v44L50 94Z' fill='%230F2942' stroke='%230F2942' stroke-width='6' stroke-linejoin='round'/%3E%3Cpath d='M50 6 88.1 28v44L50 94Z' fill='%231E6B52' stroke='%231E6B52' stroke-width='6' stroke-linejoin='round'/%3E%3Cpath d='M30 51 44 65 71 36' fill='none' stroke='%23fff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
   <!-- Tipografia -->
@@ -220,6 +232,38 @@
     .faq-panel p { padding: 0 3.5rem 1.6rem 0; color: var(--muted); max-width: 42rem; }
     .faq-item[data-open="true"] .faq-panel { grid-template-rows: 1fr; }
 
+    /* Faixa do presente (topo) */
+    .gift-bar { background: var(--navy-900); color: #E2E8F0; font-size: .875rem; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .gift-bar a { color: #FCD34D; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Apps de Bolso */
+    .apps-visual { position: relative; border-radius: 1.25rem; overflow: hidden; background: radial-gradient(600px 300px at 50% 0%, rgba(217,119,6,.22), transparent 70%), var(--navy-900); border: 1px solid rgba(15,41,66,.2); box-shadow: 0 40px 70px -40px rgba(10,29,48,.8); }
+    .apps-visual img { display: block; width: 100%; height: auto; }
+    .app-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: .875rem; background: #fff; padding: 1.5rem; transition: border-color .15s ease, box-shadow .15s ease; }
+    .app-card:hover { border-color: #94A3B8; box-shadow: 0 20px 40px -28px rgba(15,41,66,.45); }
+    .app-ico { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: .625rem; background: var(--navy); color: #FCD34D; }
+    .app-ico svg { width: 1.3rem; height: 1.3rem; }
+    .app-card h3 { margin-top: 1.1rem; font-size: 1.125rem; font-weight: 700; }
+    .app-card p { margin-top: .4rem; color: var(--muted); font-size: .9375rem; flex: 1; }
+    .app-link { margin-top: 1.1rem; display: inline-flex; align-items: center; gap: .4rem; font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; font-size: .875rem; color: var(--tech); }
+    .app-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .tag-new { display: inline-block; margin-left: .4rem; padding: .1rem .45rem; border-radius: 4px; background: #FEF3C7; color: #92400E; font-size: .6875rem; font-weight: 700; letter-spacing: .02em; vertical-align: middle; }
+    .price-box { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; padding: 1.5rem 1.75rem; border-radius: 1rem; background: var(--navy); color: #fff; }
+    .price-box .price { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 2.5rem; line-height: 1; letter-spacing: -.03em; color: #fff; }
+    .price-box .price small { font-size: 1rem; font-weight: 700; margin-right: .25rem; color: #FCD34D; }
+    .insp-steps { display: grid; gap: .75rem; counter-reset: s; }
+    .insp-steps li { counter-increment: s; display: flex; gap: .9rem; align-items: flex-start; }
+    .insp-steps li::before { content: counter(s); flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 999px; background: var(--action); color: var(--navy-900); font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: .875rem; }
+    .insp-phone { max-width: 15rem; margin-inline: auto; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 30px 60px -28px rgba(0,0,0,.8); }
+    .insp-phone img { display: block; width: 100%; height: auto; }
+
+    /* Presente: DDS */
+    .gift { background: radial-gradient(700px 360px at 88% 10%, rgba(217,119,6,.2), transparent 65%), linear-gradient(180deg, #0A1D30, #0F2942); color: #fff; }
+    .gift-topics { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .gift-topics span { padding: .35rem .75rem; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); font-size: .8125rem; font-weight: 500; color: #E2E8F0; }
+    .gift-img { border-radius: 1rem; overflow: hidden; }
+    .gift-img img { display: block; width: 100%; height: auto; }
+
     /* Botão flutuante */
     .fab { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 40; display: flex; align-items: center; height: 3.5rem; padding-inline: 1rem; border-radius: 999px; background: var(--navy); color: #fff; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 18px 36px -14px rgba(10,29,48,.7); transition: background-color .15s ease; }
     .fab:hover { background: #16375A; }
@@ -240,6 +284,14 @@
   <!-- ============================================================
        NAVBAR
   ============================================================= -->
+  <!-- Faixa do presente -->
+  <div class="gift-bar">
+    <p class="wrap py-2.5 text-center">
+      Presente para TSTs: <b class="text-white">10 DDS prontos, grátis, em PDF.</b>
+      <a href="#dds-gratis" data-robo data-msg="DDS">Mande DDS no WhatsApp e receba na hora</a>
+    </p>
+  </div>
+
   <header class="site-header">
     <nav class="wrap h-[4.5rem] flex items-center justify-between gap-4" aria-label="Navegação principal">
       <a href="#topo" class="flex items-center gap-3 shrink-0">
@@ -252,8 +304,9 @@
       </a>
 
       <div class="hidden lg:flex items-center gap-9">
+        <a href="#apps" class="nav-link">Apps de Bolso</a>
+        <a href="#dds-gratis" class="nav-link">DDS Grátis</a>
         <a href="#acervo" class="nav-link">O Acervo</a>
-        <a href="#diferenciais" class="nav-link">Diferenciais</a>
         <a href="#fundador" class="nav-link">Sobre o Fundador</a>
         <a href="#faq" class="nav-link">FAQ</a>
       </div>
@@ -274,6 +327,8 @@
     <!-- Menu mobile -->
     <div id="menu-mobile" class="hidden lg:hidden border-t border-line bg-white">
       <div class="wrap py-4 flex flex-col font-display font-semibold text-navy text-lg">
+        <a href="#apps" class="py-3.5 border-b border-line">Apps de Bolso</a>
+        <a href="#dds-gratis" class="py-3.5 border-b border-line">DDS Grátis</a>
         <a href="#acervo" class="py-3.5 border-b border-line">O Acervo</a>
         <a href="#diferenciais" class="py-3.5 border-b border-line">Diferenciais</a>
         <a href="#fundador" class="py-3.5 border-b border-line">Sobre o Fundador</a>
@@ -297,10 +352,11 @@
 
         <!-- Coluna esquerda -->
         <div>
-          <span class="hero-badge">
-            <i data-lucide="shield-check" class="w-4 h-4" aria-hidden="true"></i>
-            Conformidade com as NRs Vigentes
-          </span>
+          <a href="#apps" class="hero-badge hover:bg-white/10">
+            <i data-lucide="smartphone" class="w-4 h-4" aria-hidden="true"></i>
+            Novo: Apps de Bolso para o TST por R$ 9,99
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          </a>
 
           <h1 class="mt-7">Menos horas montando documento. Mais tempo em campo, onde o risco está.</h1>
 
@@ -381,6 +437,113 @@
         <li><i data-lucide="scale" aria-hidden="true"></i><div><b>Documentos Sempre Atualizados</b><span>Revisados conforme as NRs em vigor.</span></div></li>
         <li><i data-lucide="zap" aria-hidden="true"></i><div><b>Entrega Imediata</b><span>Acesso liberado após a confirmação.</span></div></li>
       </ul>
+    </section>
+
+    <!-- ============================================================
+         APPS DE BOLSO
+    ============================================================= -->
+    <section id="apps" class="section">
+      <div class="wrap">
+        <div class="grid lg:grid-cols-[1fr_1.05fr] gap-12 lg:gap-16 items-center">
+          <div>
+            <p class="text-sm font-semibold text-tech tracking-wide">APPS DE BOLSO · R$ 9,99 CADA</p>
+            <h2 class="section-title mt-3">As ferramentas do dia a dia do TST, no celular</h2>
+            <p class="section-lead">NRs em mapas mentais, relatório de inspeção pela foto e documentos de SST que se preenchem sozinhos. Funcionam no celular e no computador, até sem internet.</p>
+            <div class="price-box mt-9">
+              <div>
+                <p class="price"><small>R$</small>9,99</p>
+                <p class="mt-1.5 text-sm text-slate-300">cada app · pagamento único</p>
+              </div>
+              <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+              <a href="#apps" data-robo data-msg="Quero o teste grátis" class="btn btn-action px-6 py-3.5 text-base">
+                Pedir o teste grátis
+                <i data-lucide="arrow-right" class="w-5 h-5" aria-hidden="true"></i>
+              </a>
+            </div>
+            <p class="mt-4 text-sm text-slate-500">Você testa antes de comprar. Sem mensalidade.</p>
+          </div>
+          <div class="apps-visual">
+            <img src="assets/apps-de-bolso.webp" width="720" height="360" alt="Telas dos apps Cartões NR de Bolso, Inspeção de Bolso e Pasta SST de Bolso" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="mt-14 lg:mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="app-card">
+            <span class="app-ico"><i data-lucide="camera" aria-hidden="true"></i></span>
+            <h3>Inspeção de Bolso<span class="tag-new">NOVO</span></h3>
+            <p>Tire a foto, fale o que viu e o relatório sai pronto, com NR, item, risco e plano de ação.</p>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o Inspeção de Bolso" class="app-link">Testar grátis <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+          <article class="app-card">
+            <span class="app-ico"><i data-lucide="network" aria-hidden="true"></i></span>
+            <h3>Cartões NR de Bolso</h3>
+            <p>As 38 NRs em mapas mentais, com o item da norma, para consultar em campo em segundos.</p>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o Cartões NR de Bolso" class="app-link">Testar grátis <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+          <article class="app-card">
+            <span class="app-ico"><i data-lucide="folder-check" aria-hidden="true"></i></span>
+            <h3>Pasta SST de Bolso</h3>
+            <p>19 documentos de SST que se preenchem sozinhos: cadastre a empresa uma vez e gere o resto.</p>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o Pasta SST de Bolso" class="app-link">Testar grátis <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+          <article class="app-card">
+            <span class="app-ico"><i data-lucide="library" aria-hidden="true"></i></span>
+            <h3>Pacote SST de Bolso</h3>
+            <p>NRs, NHOs, PPP, Bombeiros SP e eSocial reunidos num só lugar, para consultar no dia a dia.</p>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o Pacote SST de Bolso" class="app-link">Testar grátis <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+          <article class="app-card">
+            <span class="app-ico"><i data-lucide="briefcase" aria-hidden="true"></i></span>
+            <h3>RH de Bolso</h3>
+            <p>Convenção coletiva, tabelas e calculadoras para as dúvidas de RH que chegam até o técnico.</p>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o RH de Bolso" class="app-link">Testar grátis <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+          <article class="app-card" style="background:var(--navy);border-color:var(--navy)">
+            <h3 style="margin-top:0;color:#fff">Relatório de inspeção em 1 minuto</h3>
+            <ol class="insp-steps mt-5 text-slate-200 text-[.9375rem]">
+              <li>Tire a foto</li>
+              <li>Fale o que viu</li>
+              <li>O app preenche NR, item, risco e plano de ação e gera PDF, Word e Excel</li>
+            </ol>
+            <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+            <a href="#apps" data-robo data-msg="Quero testar o Inspeção de Bolso" class="app-link" style="color:#FCD34D">Ver funcionando no WhatsApp <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRESENTE: 10 DDS GRÁTIS
+    ============================================================= -->
+    <section id="dds-gratis" class="section gift">
+      <div class="wrap grid lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-16 items-center">
+        <div>
+          <p class="text-sm font-semibold tracking-wide" style="color:#FCD34D">PRESENTE PARA TÉCNICOS E ESTUDANTES DE SST</p>
+          <h2 class="section-title mt-3 !text-white">10 DDS prontos, grátis, em PDF</h2>
+          <ul class="incl mt-7 !text-slate-200" style="--line:rgba(255,255,255,.1)">
+            <li><i data-lucide="check" aria-hidden="true" style="color:#7FD1AE"></i><span>Roteiro para falar em 5 minutos</span></li>
+            <li><i data-lucide="check" aria-hidden="true" style="color:#7FD1AE"></i><span>Perguntas para a equipe participar</span></li>
+            <li><i data-lucide="check" aria-hidden="true" style="color:#7FD1AE"></i><span>Lista de presença pronta para imprimir e assinar</span></li>
+          </ul>
+          <div class="gift-topics mt-7">
+            <span>EPI</span><span>Trabalho em altura</span><span>Eletricidade</span><span>Máquinas</span><span>Incêndio</span><span>Ergonomia</span><span>Ferramentas</span><span>Quase acidente</span>
+          </div>
+          <!-- INSERIR LINK DO ROBÔ DE VENDAS AQUI -->
+          <a href="#dds-gratis" data-robo data-msg="DDS" class="btn btn-action mt-10 px-7 py-4 text-base sm:text-lg">
+            <i data-lucide="gift" class="w-5 h-5" aria-hidden="true"></i>
+            Receber os 10 DDS no WhatsApp
+          </a>
+          <p class="mt-4 text-sm text-slate-400">É só mandar a palavra DDS. O PDF chega na hora.</p>
+        </div>
+        <div class="gift-img">
+          <img src="assets/dds-gratis.webp" width="810" height="470" alt="Prévia do PDF com os 10 DDS prontos" loading="lazy" />
+        </div>
+      </div>
     </section>
 
     <!-- ============================================================
@@ -710,6 +873,33 @@
         <div class="border-t border-navy">
           <div class="faq-item" data-open="false">
             <h3>
+              <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a1">
+                <span>Os Apps de Bolso funcionam sem internet?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-a1" class="faq-panel" role="region"><div><p>Sim. Eles abrem no celular e no computador e funcionam mesmo sem sinal, o que ajuda em área de produção, obra ou subsolo.</p></div></div>
+          </div>
+          <div class="faq-item" data-open="false">
+            <h3>
+              <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a2">
+                <span>Como funciona o teste grátis dos apps?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-a2" class="faq-panel" role="region"><div><p>Você pede pelo WhatsApp e recebe o acesso para testar. Se gostar, paga R$ 9,99 por app, uma única vez, sem mensalidade.</p></div></div>
+          </div>
+          <div class="faq-item" data-open="false">
+            <h3>
+              <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-a3">
+                <span>Como recebo os 10 DDS grátis?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-a3" class="faq-panel" role="region"><div><p>Mande a palavra DDS para o WhatsApp (11) 97056-3178. O PDF com os 10 DDS, roteiros, perguntas e lista de presença chega na mesma conversa.</p></div></div>
+          </div>
+          <div class="faq-item" data-open="false">
+            <h3>
               <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-1">
                 <span>Posso inserir a minha logo e os dados da empresa que atendo?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
@@ -781,7 +971,7 @@
             <span class="block text-[11px] text-slate-400 mt-1.5">Segurança Ocupacional</span>
           </span>
         </div>
-        <p class="mt-5 max-w-xs">Acervos técnicos editáveis para profissionais de Segurança do Trabalho.</p>
+        <p class="mt-5 max-w-xs">Apps de bolso e acervos técnicos editáveis para profissionais de Segurança do Trabalho.</p>
       </div>
 
       <div>
@@ -801,6 +991,8 @@
       <div>
         <p class="font-display font-bold text-white">Navegação</p>
         <ul class="mt-4 space-y-2.5">
+          <li><a href="#apps" class="hover:text-white">Apps de Bolso</a></li>
+          <li><a href="#dds-gratis" class="hover:text-white">10 DDS Grátis</a></li>
           <li><a href="#acervo" class="hover:text-white">O Acervo</a></li>
           <li><a href="#diferenciais" class="hover:text-white">Diferenciais</a></li>
           <li><a href="#fundador" class="hover:text-white">Sobre o Fundador</a></li>
@@ -858,7 +1050,9 @@
       // Link do robô em todos os CTAs
       if (ROBO_URL) {
         document.querySelectorAll('[data-robo]').forEach(el => {
-          el.href = ROBO_URL;
+          el.href = el.dataset.msg
+            ? 'https://wa.me/' + WHATSAPP_NUMERO.replace(/\D/g, '') + '?text=' + encodeURIComponent(el.dataset.msg)
+            : ROBO_URL;
           el.target = '_blank';
           el.rel = 'noopener';
         });
