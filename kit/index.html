@@ -22,6 +22,10 @@
     button,a.b{display:block;width:100%;text-align:center;border:0;border-radius:12px;padding:15px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
     .main{background:#1877F2;color:#fff}
     .sec{background:#E2E8F0;color:#0F2942}
+    .tabs{display:flex;gap:8px;padding:14px 16px 0}
+    .tabs button{flex:1;padding:10px;border-radius:10px;border:1px solid #CBD5E1;background:#fff;color:#0F2942;font-weight:700;font-size:14px;cursor:pointer}
+    .tabs button[aria-pressed="true"]{background:#0F2942;color:#fff;border-color:#0F2942}
+    .txt{border-top:0 !important}
     .ok{display:none;margin:0 16px 14px;padding:10px 12px;border-radius:10px;background:#DCFCE7;color:#166534;font-size:14px;font-weight:600}
   </style>
 </head>
@@ -34,6 +38,7 @@
     <div class="how">
       <b>Como postar pelo celular:</b>
       <ol>
+        <li>Escolha um dos textos (Texto 1, 2 ou 3). Use um texto diferente em cada grupo.</li>
         <li>Toque no botão azul do post. O texto é copiado e a imagem abre para compartilhar.</li>
         <li>Escolha <b>Facebook</b> e depois <b>Grupo</b>.</li>
         <li>Toque no campo de texto, segure e escolha <b>Colar</b>. Publique.</li>
@@ -41,45 +46,10 @@
       Se o botão azul não abrir o Facebook, use "Copiar só o texto" e "Baixar a imagem" e monte o post na mão.
     </div>
 
-    <section class="post" data-img="post-apps.jpg" data-name="CAGB-Apps-de-Bolso.jpg">
-      <h2>Post 1 · Apps de Bolso</h2>
-      <img src="post-apps.jpg" alt="Arte dos 5 Apps de Bolso" />
-      <div class="txt">Pessoal, sou técnico de segurança desde 2007 e criei 5 apps para ganhar tempo no dia a dia do TST 👷‍♂️
-
-O mais testado é a Pasta SST de Bolso: você cadastra a empresa uma vez e gera 19 documentos de SST que se preenchem sozinhos.
-
-Também tem relatório de inspeção pela foto, as 38 NRs em mapas mentais, NHOs, PPP, eSocial e RH.
-
-Dá para testar grátis antes de pagar. Depois é R$ 9,99 por app, pagamento único, sem mensalidade.
-
-👉 Teste grátis: https://cagb-47.github.io/cagb-safety-work/apps/
-🎁 E de presente, 10 DDS prontos: https://cagb-47.github.io/cagb-safety-work/dds/</div>
-      <p class="ok">Texto copiado! Agora escolha Facebook e cole o texto no post.</p>
-      <div class="btns">
-        <button class="main" type="button">Copiar texto e compartilhar imagem</button>
-        <button class="sec copy" type="button">Copiar só o texto</button>
-        <a class="b sec" href="post-apps.jpg" download="CAGB-Apps-de-Bolso.jpg">Baixar a imagem</a>
-      </div>
-    </section>
-
-    <section class="post" data-img="post-dds.jpg" data-name="CAGB-10-DDS-Gratis.jpg">
-      <h2>Post 2 · 10 DDS grátis</h2>
-      <img src="post-dds.jpg" alt="Arte dos 10 DDS grátis" />
-      <div class="txt">Pessoal, montei 10 DDS prontos para quem é técnico ou estudante de Segurança do Trabalho 👷‍♂️
-
-Cada um tem roteiro para falar em 5 minutos, perguntas para a equipe participar e lista de presença.
-
-É de graça. Toque no link, envie a mensagem e o PDF chega na hora no seu WhatsApp:
-👉 https://cagb-47.github.io/cagb-safety-work/dds/</div>
-      <p class="ok">Texto copiado! Agora escolha Facebook e cole o texto no post.</p>
-      <div class="btns">
-        <button class="main" type="button">Copiar texto e compartilhar imagem</button>
-        <button class="sec copy" type="button">Copiar só o texto</button>
-        <a class="b sec" href="post-dds.jpg" download="CAGB-10-DDS-Gratis.jpg">Baixar a imagem</a>
-      </div>
-    </section>
+    <div id="posts"></div>
   </main>
   <script>
+    const POSTS = [{"t": "Post 1 · Apps de Bolso", "img": "post-apps.jpg", "name": "CAGB-Apps-de-Bolso.jpg", "alt": "Arte dos 5 Apps de Bolso", "v": ["Pessoal, sou técnico de segurança desde 2007 e criei 5 apps para ganhar tempo no dia a dia do TST 👷‍♂️\n\nO mais testado é a Pasta SST de Bolso: você cadastra a empresa uma vez e gera 19 documentos de SST que se preenchem sozinhos.\n\nTambém tem relatório de inspeção pela foto, as 38 NRs em mapas mentais, NHOs, PPP, eSocial e RH.\n\nDá para testar grátis antes de pagar. Depois é R$ 9,99 por app, pagamento único, sem mensalidade.\n\n👉 Teste grátis: https://cagb-47.github.io/cagb-safety-work/apps/\n🎁 E de presente, 10 DDS prontos: https://cagb-47.github.io/cagb-safety-work/dds/", "Quanto tempo você leva para montar uma ordem de serviço? ⏱️\n\nSou TST desde 2007 e sei quanto tempo se perde formatando documento. Por isso criei a Pasta SST de Bolso: cadastra a empresa uma vez e os 19 documentos de SST saem preenchidos.\n\nUm técnico que testou disse que ficou \"muito bom e bem satisfatório\".\n\nTeste grátis antes de decidir. Se gostar, é R$ 9,99, uma vez só, sem mensalidade.\n👉 https://cagb-47.github.io/cagb-safety-work/apps/", "Relatório de inspeção em 1 minuto: tira a foto, fala o que viu e o app preenche NR, item, risco e plano de ação 📸\n\nÉ o Inspeção de Bolso, um dos 5 apps que criei para o dia a dia do TST (sou técnico desde 2007). Gera PDF, Word e Excel e funciona até sem internet.\n\nTeste grátis no WhatsApp, sem compromisso. Depois é R$ 9,99 por app, pagamento único.\n👉 https://cagb-47.github.io/cagb-safety-work/apps/"]}, {"t": "Post 2 · 10 DDS grátis", "img": "post-dds.jpg", "name": "CAGB-10-DDS-Gratis.jpg", "alt": "Arte dos 10 DDS grátis", "v": ["Pessoal, montei 10 DDS prontos para quem é técnico ou estudante de Segurança do Trabalho 👷‍♂️\n\nCada um tem roteiro para falar em 5 minutos, perguntas para a equipe participar e lista de presença.\n\nÉ de graça. Toque no link, envie a mensagem e o PDF chega na hora no seu WhatsApp:\n👉 https://cagb-47.github.io/cagb-safety-work/dds/", "DDS de amanhã ainda não está pronto? 😅\n\nSeparei 10 DDS prontos em PDF: EPI, trabalho em altura, eletricidade, máquinas, incêndio, ergonomia, ferramentas e quase acidente. Cada um com roteiro de 5 minutos, perguntas para a equipe e lista de presença.\n\nPresente de técnico para técnico (sou TST desde 2007). É só tocar no link e o PDF chega no seu WhatsApp:\n👉 https://cagb-47.github.io/cagb-safety-work/dds/", "Para quem está começando na área ou precisa variar o DDS da semana 📋\n\n10 DDS prontos, grátis, para imprimir e aplicar: roteiro, perguntas para a equipe participar e lista de presença para assinar.\n\nToque no link, envie a mensagem e receba na hora:\n👉 https://cagb-47.github.io/cagb-safety-work/dds/\n\nSe ajudar, compartilha com algum colega TST 🤝"]}];
     async function copyText(t) {
       try { await navigator.clipboard.writeText(t); return true; }
       catch (e) {
@@ -87,23 +57,34 @@ Cada um tem roteiro para falar em 5 minutos, perguntas para a equipe participar 
         let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {} a.remove(); return ok;
       }
     }
-    document.querySelectorAll('.post').forEach(post => {
-      const text = post.querySelector('.txt').innerText;
-      const ok = post.querySelector('.ok');
-      const show = () => { ok.style.display = 'block'; };
-      post.querySelector('.copy').addEventListener('click', async () => { if (await copyText(text)) show(); });
-      post.querySelector('.main').addEventListener('click', async () => {
-        await copyText(text); show();
+    const root = document.getElementById('posts');
+    POSTS.forEach(p => {
+      const sec = document.createElement('section'); sec.className = 'post';
+      sec.innerHTML = `<h2></h2><img alt=""><div class="tabs"></div><div class="txt"></div>
+        <p class="ok">Texto copiado! Agora escolha Facebook e cole o texto no post.</p>
+        <div class="btns"><button class="main" type="button">Copiar texto e compartilhar imagem</button>
+        <button class="sec copy" type="button">Copiar só o texto</button>
+        <a class="b sec dl">Baixar a imagem</a></div>`;
+      sec.querySelector('h2').textContent = p.t;
+      const img = sec.querySelector('img'); img.src = p.img; img.alt = p.alt;
+      const dl = sec.querySelector('.dl'); dl.href = p.img; dl.download = p.name;
+      const txt = sec.querySelector('.txt'), tabs = sec.querySelector('.tabs'), ok = sec.querySelector('.ok');
+      let cur = 0;
+      const pick = i => { cur = i; txt.textContent = p.v[i]; ok.style.display = 'none';
+        tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', j === i)); };
+      p.v.forEach((_, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Texto ' + (i + 1); b.onclick = () => pick(i); tabs.appendChild(b); });
+      pick(0);
+      sec.querySelector('.copy').onclick = async () => { if (await copyText(p.v[cur])) ok.style.display = 'block'; };
+      sec.querySelector('.main').onclick = async () => {
+        await copyText(p.v[cur]); ok.style.display = 'block';
         try {
-          const blob = await (await fetch(post.dataset.img)).blob();
-          const file = new File([blob], post.dataset.name, { type: 'image/jpeg' });
-          if (navigator.canShare && navigator.canShare({ files: [file] })) {
-            await navigator.share({ files: [file] });
-          } else {
-            const a = document.createElement('a'); a.href = post.dataset.img; a.download = post.dataset.name; a.click();
-          }
+          const blob = await (await fetch(p.img)).blob();
+          const file = new File([blob], p.name, { type: 'image/jpeg' });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file] });
+          else { const a = document.createElement('a'); a.href = p.img; a.download = p.name; a.click(); }
         } catch (e) { /* compartilhamento cancelado */ }
-      });
+      };
+      root.appendChild(sec);
     });
   </script>
 </body>
